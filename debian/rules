@@ -1,0 +1,4 @@
+#!/usr/bin/make -f
+# debhelper cmake buildsystem; dh_installsystemd picks up the systemd unit.
+%:
+	dh $@ --buildsystem=cmake

@@ -1,0 +1,2 @@
+# Water-cooler LCD (1A2C:4984): grant access to the hidraw node so non-root can drive it
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1a2c", ATTRS{idProduct}=="4984", MODE="0660", GROUP="plugdev", TAG+="uaccess"

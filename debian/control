@@ -1,0 +1,18 @@
+Source: cputemp-hid
+Section: utils
+Priority: optional
+Maintainer: Anatdx <an@anatdx.com>
+Build-Depends: debhelper-compat (= 13), cmake
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: cputemp-hid
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: water-cooler HID display driver (1A2C:4984)
+ Drives the two-row LCD on a water-cooler pump head that enumerates as a
+ USB HID "gaming keyboard" (1A2C:4984). Reads CPU temperature, usage and
+ package power, and pushes them to the display via HID feature reports.
+ .
+ Independent Linux port of the vendor's Windows-only "CPU TEMP Monitor"
+ tool, with no third-party runtime dependencies. Ships a systemd service.

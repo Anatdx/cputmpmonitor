@@ -1,0 +1,22 @@
+# Build output
+/build/
+*.o
+*.deb
+*.ddeb
+*.buildinfo
+*.changes
+
+# Release artifacts (uploaded to releases, not committed)
+*.tar.gz
+*.tar.xz
+*.asc
+*.sig
+
+# Local-only inputs / artifacts (not published)
+*.exe
+extracted/
+*.pcapng
+
+# OS / editor cruft
+.DS_Store
+__pycache__/

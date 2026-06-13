@@ -1,0 +1,6 @@
+cputemp-hid (1.0.0) unstable; urgency=medium
+
+  * Initial release: Linux/C++ port of the vendor's Windows-only
+    "CPU TEMP Monitor" water-cooler display tool (USB HID 1A2C:4984).
+
+ -- Anatdx <an@anatdx.com>  Sat, 13 Jun 2026 08:00:00 +0000
